@@ -1,0 +1,214 @@
+/* 拍照识别（原型 px ×2） */
+
+.ocr-screen {
+  min-height: 100vh;
+}
+
+.ocr-missing {
+  padding: 120px 60px;
+  font-size: 32px;
+  text-align: center;
+}
+
+.ocr-content {
+  padding: 44px 40px calc(env(safe-area-inset-bottom) + 72px);
+}
+
+.ocr-picker {
+  display: flex;
+  min-height: 420px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  border: 2px dashed var(--sage);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.16);
+  text-align: center;
+}
+
+.ocr-picker-title {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.ocr-picker-sub {
+  color: var(--ink-soft);
+  font-size: 20px;
+}
+
+.receipt-frame {
+  position: relative;
+  height: 504px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #ded4c2;
+}
+
+.receipt-img {
+  width: 100%;
+  height: 100%;
+}
+
+.scan-corner {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-color: #fff;
+  border-style: solid;
+
+  &.top-left {
+    top: 28px;
+    left: 28px;
+    border-width: 4px 0 0 4px;
+  }
+
+  &.top-right {
+    top: 28px;
+    right: 28px;
+    border-width: 4px 4px 0 0;
+  }
+
+  &.bottom-left {
+    bottom: 28px;
+    left: 28px;
+    border-width: 0 0 4px 4px;
+  }
+
+  &.bottom-right {
+    right: 28px;
+    bottom: 28px;
+    border-width: 0 4px 4px 0;
+  }
+}
+
+.ocr-summary {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 32px;
+  padding: 28px;
+  border: 2px solid var(--line);
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.ocr-summary-icon {
+  display: flex;
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.ocr-summary-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ocr-summary-title {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.ocr-summary-sub {
+  color: var(--ink-soft);
+  font-size: 18px;
+}
+
+.detected-list {
+  margin-top: 34px;
+  border-top: 2px solid var(--line);
+}
+
+.detected-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 4px;
+  border-bottom: 2px solid var(--line);
+
+  &.selected .check-box {
+    border-color: var(--terracotta);
+    background: var(--terracotta);
+  }
+}
+
+.check-box {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--sage);
+  border-radius: 50%;
+}
+
+.detected-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detected-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.detected-sub {
+  color: var(--ink-soft);
+  font-size: 18px;
+}
+
+.detected-amount {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.ocr-note {
+  display: block;
+  margin-top: 24px;
+  color: var(--ink-soft);
+  font-size: 18px;
+  line-height: 1.5;
+
+  &.center {
+    text-align: center;
+  }
+}
+
+/* 识别失败：原图仍在上方 receipt-frame 展示，此处给重试入口 */
+.ocr-failed-card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 32px;
+  padding: 36px 28px;
+  border: 2px solid rgba(210, 95, 63, 0.35);
+  border-radius: 8px;
+  background: rgba(210, 95, 63, 0.06);
+  text-align: center;
+}
+
+.ocr-failed-title {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.ocr-failed-sub {
+  color: var(--ink);
+  font-size: 22px;
+}
+
+.ocr-failed-note {
+  color: var(--ink-soft);
+  font-size: 18px;
+  line-height: 1.5;
+}

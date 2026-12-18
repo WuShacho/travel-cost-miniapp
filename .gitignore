@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# OS files
+.DS_Store
+
+# logs
+*.log
+npm-debug.log*
+
+# secrets / local-only config
+private.key
+project.private.config.json
+
+# build caches
+.swc/
+.taro/
+.temp/
+
+# local temp artifacts
+1a5f65e62c89307372d1f9a7ba6b0bef/

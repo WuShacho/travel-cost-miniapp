@@ -1,0 +1,46 @@
+/* 客服反馈入口：标题下的轻量文字胶囊（首页 / 房间页共用）
+ * 外层 Button 高 88rpx 保证热区，内层 pill 高 48rpx 为可见胶囊；
+ * 默认 margin 供首页标题区使用，房间页在 page scss 中覆盖上边距。 */
+.feedback-chip {
+  display: inline-flex;
+  height: 88px;
+  align-self: flex-start;
+  align-items: center;
+  justify-content: center;
+  /* 上下透明余量撑出 88rpx 热区；负下边距收回占位，避免明显拉高头部 */
+  margin: 4px 0 -40px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  line-height: 1;
+
+  /* 微信原生 button 默认边框由 ::after 绘制，需显式去除 */
+  &::after {
+    border: 0;
+  }
+}
+
+.feedback-chip-pill {
+  display: inline-flex;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 22px;
+  border: 2px solid rgba(37, 54, 63, 0.16);
+  border-radius: 999px;
+  background: transparent;
+  transition: background-color 140ms ease;
+}
+
+.feedback-chip-hover .feedback-chip-pill {
+  background: rgba(37, 54, 63, 0.06);
+}
+
+.feedback-chip-label {
+  color: var(--ink-soft);
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}

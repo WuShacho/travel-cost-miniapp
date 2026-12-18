@@ -1,0 +1,199 @@
+/* 全局主题（视觉规范来自原型 prototype.css）
+ * 温暖象牙白底、深海军蓝文字、陶土橙强调；标题旅行手账/杂志感（宋体系）。
+ * designWidth 750：原型 px 尺寸 ×2 书写。 */
+
+page {
+  --paper: #f7f0e2;
+  --paper-deep: #efe4d0;
+  --ink: #17364a;
+  --ink-soft: #53656d;
+  --terracotta: #d25f3f;
+  --terracotta-dark: #b94d31;
+  --sage: #8d9c89;
+  --sage-deep: #6b8f63;
+  --line: rgba(31, 57, 66, 0.17);
+
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 28px;
+}
+
+/* 手账/杂志感衬线标题 */
+.serif {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", serif;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--terracotta);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+/* 主行动按钮 */
+.save-button {
+  display: flex;
+  width: 100%;
+  height: 108px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 44px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--terracotta);
+  color: #fff;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 30px;
+  font-weight: 600;
+  box-shadow: 0 16px 36px rgba(160, 69, 43, 0.2);
+
+  &.disabled {
+    opacity: 0.45;
+  }
+}
+
+.sheet-primary-button {
+  display: flex;
+  width: 100%;
+  height: 96px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  border-radius: 6px;
+  background: var(--terracotta);
+  color: #fff;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 28px;
+  font-weight: 600;
+
+  &.disabled {
+    opacity: 0.45;
+  }
+}
+
+.sheet-text-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 20px;
+  color: var(--ink-soft);
+  font-size: 22px;
+  text-align: center;
+}
+
+/* 删除确认弹层（旅程 / 记录共用） */
+.delete-sheet {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 12px 36px 28px;
+  text-align: center;
+
+  .delete-warning-icon {
+    display: flex;
+    width: 88px;
+    height: 88px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    border-radius: 50%;
+    background: rgba(210, 95, 63, 0.12);
+  }
+
+  .delete-title {
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .delete-copy {
+    max-width: 560px;
+    margin: 16px 0 36px;
+    color: var(--ink-soft);
+    font-size: 22px;
+    line-height: 1.6;
+  }
+
+  .delete-actions {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+
+    .delete-btn {
+      display: flex;
+      flex: 1;
+      height: 88px;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--line);
+      border-radius: 6px;
+      color: var(--ink);
+      font-size: 28px;
+      font-weight: 700;
+
+      &.destructive {
+        border-color: var(--terracotta);
+        background: var(--terracotta);
+        color: #fff9ef;
+      }
+    }
+  }
+}
+
+/* 芯片选择组 */
+.chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  .chip {
+    min-width: 108px;
+    padding: 16px 22px;
+    border: 2px solid var(--line);
+    border-radius: 36px;
+    color: var(--ink);
+    font-size: 22px;
+    text-align: center;
+
+    &.selected {
+      border-color: var(--terracotta);
+      background: var(--terracotta);
+      color: #fff;
+    }
+  }
+}
+
+/* 顶部工具栏（子页面） */
+.app-toolbar {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  display: flex;
+  height: 108px;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 2px solid var(--line);
+  background: rgba(247, 240, 226, 0.97);
+
+  .toolbar-back {
+    display: flex;
+    width: 80px;
+    height: 80px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .toolbar-title {
+    flex: 1;
+    font-family: "Songti SC", "STSong", serif;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .toolbar-spacer {
+    width: 80px;
+  }
+}

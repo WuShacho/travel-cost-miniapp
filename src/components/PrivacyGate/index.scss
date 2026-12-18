@@ -1,0 +1,33 @@
+.privacy-gate {
+  margin-top: 8px;
+}
+
+.privacy-gate-link {
+  display: block;
+  padding: 8px 0 20px;
+  color: var(--terracotta);
+  font-size: 22px;
+  text-align: center;
+}
+
+/* 隐私授权按钮必须是原生 Button（open-type="agreePrivacyAuthorization"），单独给完整按钮样式 */
+.privacy-gate-agree {
+  display: flex;
+  width: 100%;
+  height: 96px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  border: none;
+  border-radius: 6px;
+  background: var(--terracotta);
+  color: #fff;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.privacy-gate-agree::after {
+  border: none;
+}

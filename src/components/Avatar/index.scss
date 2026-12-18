@@ -1,0 +1,19 @@
+/* 统一头像：圆形 + 同一底色 / 描边，尺寸由组件内联控制 */
+.avatar-badge {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 4rpx solid rgba(255, 255, 255, 0.88);
+  border-radius: 50%;
+  background: #e8dfcf;
+  box-shadow: 0 4rpx 14rpx rgba(35, 45, 45, 0.1);
+}
+
+.avatar-badge-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
