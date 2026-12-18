@@ -19,6 +19,14 @@
 - 网页端 / 后端仓库：[WuShacho/travel-cost](https://github.com/WuShacho/travel-cost)
 - 项目介绍页：[wushacho.github.io/travel-cost](https://wushacho.github.io/travel-cost/)
 
+## 扫码体验
+
+<p align="center">
+  <img src="docs/images/wechat-qrcode.jpg" alt="微信扫码打开 旅途小账本" width="220" />
+</p>
+
+<p align="center"><b>微信扫码打开 旅途小账本</b>，或在微信搜一搜「旅途小账本」。</p>
+
 ## 功能亮点
 
 - **拍照 / 截图识账**：上传小票或支付截图到云存储，`ocrRecognize` 云函数调用腾讯云通用印刷体 OCR（TC3 签名，无 SDK 依赖），前端 `ocrParser` 自动提取金额、币种与消费描述，识别结果可在确认页逐条勾选、修改后再入库。
